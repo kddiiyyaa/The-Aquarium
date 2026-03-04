@@ -1,0 +1,6 @@
+canvas {
+  display: block;
+  margin: auto;
+  border: 2px solid orange;
+  box-shadow: 0 0 10px orange, 0 0 20px rgba(255, 140, 0, 0.4);
+}
